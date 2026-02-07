@@ -1,0 +1,370 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  padding: 53px 1px;
+  justify-content: space-between;
+  padding-right: 133px;
+}
+nav a {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: white;
+}
+nav .links {
+  display: flex;
+  gap: 40px;
+}
+
+header .img {
+  position: absolute;
+  z-index: -1;
+  left: 46.2rem;
+}
+header h1 {
+  font-weight: 400;
+  font-size: 60px;
+  line-height: 60px;
+  letter-spacing: 0%;
+}
+header .hm {
+  display: none;
+}
+header p {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 20px;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+}
+header .btn {
+  padding: 14px 26px;
+  background: #68B738;
+  color: white;
+  border: none;
+}
+header .boxes {
+  display: flex;
+  align-items: center;
+  padding: 1px 86px;
+  gap: 29px;
+}
+@media (max-width: 768px) {
+  header .img {
+    display: none;
+  }
+  header a {
+    color: black;
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+  }
+  header .links {
+    display: flex;
+    gap: 15px;
+  }
+  header .boxes {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+  header nav {
+    padding: 24px 30px;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+  }
+  header .img2 {
+    width: 500px;
+  }
+}
+@media (max-width: 320px) {
+  header .boxes {
+    padding: 10px 10px;
+  }
+  header .hm {
+    display: flex;
+  }
+  header .links {
+    display: none;
+  }
+  header nav {
+    justify-content: space-between;
+    padding: 10px 10px;
+  }
+  header h1 {
+    font-weight: 400;
+    font-size: 36px;
+    line-height: 36px;
+    letter-spacing: 0%;
+    text-align: center;
+  }
+  header .img2 {
+    width: 280px;
+  }
+  header p {
+    font-size: 12px;
+    text-align: center;
+  }
+  header .btn {
+    padding: 7px 44px;
+    text-align: center;
+  }
+}
+
+.section1 {
+  padding: 82px 110px;
+}
+.section1 .card {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+.section1 p {
+  font-family: Arial;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0%;
+}
+.section1 h1 {
+  font-weight: 400;
+  font-size: 36px;
+  line-height: 36px;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+}
+.section1 h2 {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+}
+.section1 .box {
+  padding: 41px 52px;
+  background: #F2F2F2;
+}
+.section1 .boxes {
+  display: flex;
+  gap: 80px;
+}
+@media (max-width: 768px) {
+  .section1 {
+    padding: 22px 20px;
+  }
+  .section1 .boxes {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+  .section1 p {
+    font-size: 12px;
+  }
+}
+@media (max-width: 320px) {
+  .section1 .box {
+    padding: 21px 22px;
+  }
+  .section1 .card {
+    gap: 10px;
+  }
+  .section1 .mshq {
+    width: 50px;
+  }
+  .section1 h1 {
+    font-size: 20px;
+  }
+  .section1 p {
+    font-size: 16px;
+  }
+}
+
+.section2 {
+  padding: 71px 110px;
+}
+.section2 .box {
+  display: flex;
+  align-items: center;
+  padding: 1px 1px;
+}
+.section2 p {
+  font-family: Arial;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0%;
+}
+.section2 h1 {
+  font-weight: 400;
+  font-size: 60px;
+  line-height: 60px;
+  letter-spacing: 0%;
+}
+.section2 .boxes {
+  display: flex;
+  gap: 50px;
+}
+@media (max-width: 768px) {
+  .section2 {
+    padding: 45px 25px;
+  }
+  .section2 .boxes {
+    display: grid;
+    grid-template-columns: 2fr 2fr;
+  }
+}
+@media (max-width: 320px) {
+  .section2 {
+    padding: 45px 25px;
+  }
+  .section2 .boxes {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+  .section2 .r1 {
+    display: none;
+  }
+  .section2 .cart {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .section2 .bark {
+    width: 60px;
+  }
+  .section2 p {
+    font-size: 12px;
+  }
+  .section2 h1 {
+    font-size: 32px;
+  }
+}
+
+.section3 .boxes {
+  display: flex;
+  align-items: center;
+  background: #F2F2F2;
+  padding: 11px 110px;
+  gap: 131px;
+}
+.section3 p {
+  font-family: Arial;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0%;
+}
+.section3 .card {
+  padding: 69px 1px;
+  display: flex;
+  gap: 40px;
+}
+.section3 h2 {
+  padding: 15px 40px;
+  border: 1px solid #CDCDCD;
+  font-weight: 400;
+  font-size: 30px;
+  line-height: 37px;
+  letter-spacing: 0%;
+}
+.section3 h3 {
+  display: flex;
+  gap: 40px;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 20px;
+  letter-spacing: 0%;
+}
+.section3 h1 {
+  font-weight: 400;
+  font-size: 60px;
+  line-height: 60px;
+  letter-spacing: 0%;
+}
+@media (max-width: 768px) {
+  .section3 {
+    padding: 43px 30px;
+  }
+  .section3 .boxes {
+    display: grid;
+    grid-template-columns: 1fr;
+    background: none;
+  }
+  .section3 .cards {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+  }
+  .section3 h2 {
+    padding: 5px 10px;
+    font-size: 24px;
+  }
+  .section3 h3 {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .section3 .img {
+    width: 600px;
+  }
+}
+@media (max-width: 320px) {
+  .section3 {
+    padding: 10px 10px;
+  }
+  .section3 h1 {
+    font-size: 36px;
+  }
+  .section3 .boxes {
+    padding: 10px 10px;
+    background: #EAEAEA;
+  }
+  .section3 p {
+    font-size: 14px;
+  }
+  .section3 .cards {
+    display: flex;
+    flex-direction: column;
+  }
+  .section3 .img {
+    width: 300px;
+  }
+  .section3 h3 {
+    display: flex;
+    font-size: 15px;
+  }
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 57px 110px;
+  background: #F2F2F2;
+}
+@media (max-width: 768px) {
+  footer {
+    padding: 57px 30px;
+  }
+  footer .footer1 {
+    width: 100px;
+  }
+}
+@media (max-width: 320px) {
+  footer .footer1 {
+    width: 50px;
+  }
+}/*# sourceMappingURL=index.css.map */

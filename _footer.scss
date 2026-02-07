@@ -1,0 +1,18 @@
+footer{
+    display: flex;
+    justify-content:space-between ;
+    padding: 57px 110px;
+    background: #F2F2F2;
+@media (max-width: 768px) {
+    padding: 57px 30px;
+    .footer1{
+        width: 100px;
+    }
+}
+@media(max-width: 320px){
+    .footer1{
+ width: 50px;
+    }
+}
+
+}
